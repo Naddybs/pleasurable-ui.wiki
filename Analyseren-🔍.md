@@ -20,7 +20,7 @@ Ons project bij Funda richt zich op de volgende user story: het toevoegen van ee
 Uiteindelijk willen we de functionaliteit uitbreiden met asynchrone collaboratieve functies, zodat gebruikers samen kunnen werken aan het beoordelen van huizen. Hierbij houden we rekening met PE, performance  en accessibility om een inclusieve ervaring te behouden.
 
 ***
-## Samenwerking beginnen
+## Samenwerking beginnen **♥︎ 13-05-2024 ♥︎**
 Deze sprint werk ik samen met Riley om deze doelen te bereiken. We hebben besloten om de samenwerking te starten door naar elkaars werk van de vorige sprint te kijken. Dit heeft geholpen om te begrijpen wat al bereikt is en waar verbeteringen nodig zijn. Hieruit hebben wij besloten om opnieuw te beginnen met het bouwen van een site, zodat we alle aspecten van een pleasurable UI goed kunnen toepassen en nieuwe dingen kunnen leren.
 
 Nadat we dit hebben geanalyseerd hebben we allereerst een team canvas gemaakt om de verwachtingen, regels en waarden vast te stellen die wij willen meenemen tijdens onze samenwerking. 
