@@ -6,10 +6,13 @@
 - project board aangemaakt.
 - Begin met ideeën genereren...
 
-### ***
+***
 
-15-05-2024
+
+### 15-05-2024
 - Presentatie bijgewoond over feature branches en pull requests
 - Geoefend met het aanmaken van branches en hoe je eventueel een pull request moet opzetten.
 - Eigen feature branch aangemaakt!! 
+
+***
 
