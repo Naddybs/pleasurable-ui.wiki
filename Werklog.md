@@ -65,6 +65,9 @@
 - Nieuw ontwerp sterrenbeoordeling gemaakt
 - Submit button states ontworpen (pleasurable form validation)
 
+<img width="600" alt="Schermafbeelding 2024-05-27 om 12 26 40" src="https://github.com/Naddybs/pleasurable-ui/assets/144009698/a829d8ba-be2e-41bc-b58a-b2368ba1d5e4">
+
+
 <img width="600" alt="Schermafbeelding 2024-05-25 om 01 39 03" src="https://github.com/Naddybs/pleasurable-ui/assets/144009698/7500b563-d4eb-4090-b439-f4f42593957e">
 
 
