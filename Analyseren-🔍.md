@@ -1,4 +1,4 @@
-# Analysefase - ✨ Pleasurable user interfaces & web usability ✨
+# Analysefase ✨ Pleasurable user interfaces & web usability ✨
 
 Het hoofddoel van deze leertaak, **pleasurable UI**, is het ontwerpen en bouwen van duidelijke en pleasurable interfaces door zoveel mogelijk rekening te houden met de gebruiker en hen duidelijke en intuïtieve interacties te bieden. Dit project richt zich op het verbeteren van de web usability door middel van gebruiksvriendelijke en pleasurable interfaces. Een goed ontworpen interface heeft invloed op een goede gebruikerservaring, wat het belangrijkste is bij het bouwen van een webapplicatie.
 
