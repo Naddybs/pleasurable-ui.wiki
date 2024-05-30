@@ -33,4 +33,5 @@ Nadat we dit hebben geanalyseerd hebben we allereerst een team canvas gemaakt om
 3. Schetsen maken en brainstormen van ideeen.
 4. Begin het bouwen van de basisfunctionaliteit, de beoordelingssysteem voor de opgeslagen huizen. In latere fases meer lagen toevoegen en mooiere geavanceerdere interacties toevoegen rekening houdend met de usability.
 
-
+Bekijk hier ons projectboard
+[Projectboard Funda](https://github.com/users/Naddybs/projects/10/views/1)
