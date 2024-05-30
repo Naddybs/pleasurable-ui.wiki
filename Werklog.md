@@ -10,7 +10,7 @@
 ### 14-05-2024
 - Ideeën samen gegenereerd
 - Breakdown schets gemaakt 
-<img width="665" alt="Schermafbeelding 2024-04-19 om 11 37 35" src="https://github.com/Naddybs/pleasurable-ui/assets/144009698/df4b8b9a-c116-4122-84c2-ca9f56f734a1">
+<img width="500" alt="Schermafbeelding 2024-04-19 om 11 37 35" src="https://github.com/Naddybs/pleasurable-ui/assets/144009698/df4b8b9a-c116-4122-84c2-ca9f56f734a1">
 
 
 
