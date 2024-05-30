@@ -60,5 +60,12 @@
 
 <img width="600" alt="Schermafbeelding 2024-05-23 om 16 16 16" src="https://github.com/Naddybs/pleasurable-ui/assets/144009698/4a7f6fcb-d3f7-40a4-b67b-e31c5a15576b">
 
+24-05-2024
+- Posten sterrenbeoordeling gelukt!! 
+- Nieuw ontwerp sterrenbeoordeling gemaakt
+- Submit button states ontworpen (pleasurable form validation)
+
+<img width="600" alt="Schermafbeelding 2024-05-25 om 01 39 03" src="https://github.com/Naddybs/pleasurable-ui/assets/144009698/7500b563-d4eb-4090-b439-f4f42593957e">
+
 
 
