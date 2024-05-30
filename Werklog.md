@@ -39,8 +39,6 @@
 
 
 ### 20-05-2024
-
-
 - Kampvuursessie gedaan en de huidige samenwerking besproken
 
 <img width="600" alt="Schermafbeelding 2024-05-31 om 01 02 33" src="https://github.com/Naddybs/pleasurable-ui/assets/144009698/6d9c498e-9c5b-43ce-9174-6159243e6d50">
@@ -54,4 +52,9 @@
 
 ***
 ### 23-05-2024
-tweede laag PE vormgeving huizen section verbeterd 
+- tweede laag PE vormgeving huizen section verbeterd 
+- sterren
+<img width="600" alt="Schermafbeelding 2024-05-23 om 15 53 11" src="https://github.com/Naddybs/pleasurable-ui/assets/144009698/9bdaa2a7-1827-4d1f-9c23-734385926dc2">
+ beoordeling toegevoegd gegevens worden nog niet gepost :(
+
+
