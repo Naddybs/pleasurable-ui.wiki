@@ -16,3 +16,13 @@
 
 ***
 
+17-05-2024
+- Opdracht gekregen, my first pull request
+- Eerste opzet server gebouwd
+- Eerste pull request gemaakt!!
+
+***
+
+
+
+***
