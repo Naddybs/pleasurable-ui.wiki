@@ -38,7 +38,7 @@
 - Beoordeling functionaliteit ontworpen
 <img width="600" alt="Schermafbeelding 2024-05-25 om 00 15 28" src="https://github.com/Naddybs/pleasurable-ui/assets/144009698/e1ec43e3-e287-4356-b1c0-e0ad2a193d0c">
 
-<img width="600" alt="Schermafbeelding 2024-05-25 om 01 39 44" src="https://github.com/Naddybs/pleasurable-ui/assets/144009698/bc069b7a-b043-45f9-a74c-4ace23c0c402">
+<img width="500" alt="Schermafbeelding 2024-05-25 om 01 39 44" src="https://github.com/Naddybs/pleasurable-ui/assets/144009698/bc069b7a-b043-45f9-a74c-4ace23c0c402">
 
 
 ### 20-05-2024
@@ -49,8 +49,8 @@
 22-05-2024
 - presentatie pleasurable form validation
 - UI states beoordelings form ontworpen
-<img width="600" alt="Schermafbeelding 2024-05-30 om 21 46 28" src="https://github.com/Naddybs/pleasurable-ui/assets/144009698/e2f361e3-cbc9-4053-a7df-bd9849caa32f">
-<img width="600" alt="Schermafbeelding 2024-05-30 om 21 46 49" src="https://github.com/Naddybs/pleasurable-ui/assets/144009698/c6eacc34-87d9-4b1d-9947-f0151773797c">
+<img width="500" alt="Schermafbeelding 2024-05-30 om 21 46 28" src="https://github.com/Naddybs/pleasurable-ui/assets/144009698/e2f361e3-cbc9-4053-a7df-bd9849caa32f">
+<img width="500" alt="Schermafbeelding 2024-05-30 om 21 46 49" src="https://github.com/Naddybs/pleasurable-ui/assets/144009698/c6eacc34-87d9-4b1d-9947-f0151773797c">
 
 
 ***
@@ -65,7 +65,7 @@
 - Nieuw ontwerp sterrenbeoordeling gemaakt
 - Submit button states ontworpen (pleasurable form validation)
 
-<img width="600" alt="Schermafbeelding 2024-05-27 om 12 26 40" src="https://github.com/Naddybs/pleasurable-ui/assets/144009698/a829d8ba-be2e-41bc-b58a-b2368ba1d5e4">
+<img width="600" alt="Schermafbeelding 2024-05-27 om 11 03 59" src="https://github.com/Naddybs/pleasurable-ui/assets/144009698/b60326f4-a993-4488-9a17-bfea34bdeb97">
 
 
 <img width="600" alt="Schermafbeelding 2024-05-25 om 01 39 03" src="https://github.com/Naddybs/pleasurable-ui/assets/144009698/7500b563-d4eb-4090-b439-f4f42593957e">
