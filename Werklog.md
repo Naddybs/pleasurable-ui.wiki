@@ -80,3 +80,8 @@
 <img width="600" alt="Schermafbeelding 2024-05-26 om 20 38 58" src="https://github.com/Naddybs/pleasurable-ui/assets/144009698/a84c0289-639c-4967-9006-cdd648dc33a6">
 <img width="600" alt="Schermafbeelding 2024-05-27 om 10 56 03" src="https://github.com/Naddybs/pleasurable-ui/assets/144009698/8db5b686-7744-4722-a5e0-477616374719">
 
+27-05-2024
+- Standaard form gedrag aangepast, posten nu 100% succesvol beordeling blijft staan met refresh en wordt opgeslagen 
+<img width="600" alt="Schermafbeelding 2024-05-27 om 12 22 43" src="https://github.com/Naddybs/pleasurable-ui/assets/144009698/830d840f-8f5b-4f1b-8577-65a937990dda">
+<img width="612" alt="Schermafbeelding 2024-05-27 om 12 26 40" src="https://github.com/Naddybs/pleasurable-ui/assets/144009698/c0e83ec4-f0c0-4c98-b94d-32a55d5ab770">
+
