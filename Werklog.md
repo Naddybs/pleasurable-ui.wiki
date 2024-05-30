@@ -7,6 +7,8 @@
 - Begin met ideeën genereren...
 
 ***
+### 14-05-2024
+- Ideeën samen gegenereerd
 
 
 ### 15-05-2024
