@@ -28,8 +28,9 @@ Nadat we dit hebben geanalyseerd hebben we allereerst een team canvas gemaakt om
 <img width="899" alt="Schermafbeelding 2024-05-31 om 00 08 52" src="https://github.com/Naddybs/pleasurable-ui/assets/144009698/94a5e59e-efa8-4c7a-bb5c-21f91516d092">
 
 ### Praktische stappen bespreken - overview sprint planning
-1. Teamwork: Ik heb de repository geforkt en voegde Riley toe  als collaborator. We clonede de repo en begonnen samen te werken.
-2. Planning: We maakten een project board aan in GitHub om onze taken en voortgang bij te houden. Hierbij willen we wekelijkse standups houden om te bespreken wat we hebben gedaan en wat er nog moet gebeuren.
+1. Ik heb de repository geforkt en voegde Riley toe  als collaborator. We clonede de repo en begonnen samen te werken.
+2. We maakten een project board aan in GitHub om onze taken en voortgang bij te houden. Hierbij willen we wekelijkse standups houden om te bespreken wat we hebben gedaan en wat er nog moet gebeuren.
 3. Schetsen maken en brainstormen van ideeen.
 4. Core Functionality: Begin het bouwen van de basisfunctionaliteit, de beoordelingssysteem voor de opgeslagen huizen. In latere fases meer lagen toevoegen en mooiere geavanceerdere interacties toevoegen rekening houdend met de usability.
+
 
