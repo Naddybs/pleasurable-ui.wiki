@@ -25,7 +25,7 @@
 ### 20-05-2024
 - Kampvuursessie gedaan en de huidige samenwerking besproken
 
-<img width="950" alt="Schermafbeelding 2024-05-31 om 01 02 33" src="https://github.com/Naddybs/pleasurable-ui/assets/144009698/6d9c498e-9c5b-43ce-9174-6159243e6d50">
+<img width="600" alt="Schermafbeelding 2024-05-31 om 01 02 33" src="https://github.com/Naddybs/pleasurable-ui/assets/144009698/6d9c498e-9c5b-43ce-9174-6159243e6d50">
 
 
 ***
