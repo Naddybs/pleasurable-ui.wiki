@@ -6,6 +6,9 @@
 - project board aangemaakt.
 - Begin met ideeën genereren...
 
+<img width="600" alt="Schermafbeelding 2024-05-31 om 00 08 52" src="https://github.com/Naddybs/pleasurable-ui/assets/144009698/6ebdb751-cdf8-44c2-9444-f6b569cee10b">
+
+
 ***
 ### 14-05-2024
 - Ideeën samen gegenereerd
