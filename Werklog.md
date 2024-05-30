@@ -93,3 +93,14 @@
 <img width="600" alt="Schermafbeelding 2024-05-27 om 12 22 43" src="https://github.com/Naddybs/pleasurable-ui/assets/144009698/830d840f-8f5b-4f1b-8577-65a937990dda">
 <img width="612" alt="Schermafbeelding 2024-05-27 om 12 26 40" src="https://github.com/Naddybs/pleasurable-ui/assets/144009698/c0e83ec4-f0c0-4c98-b94d-32a55d5ab770">
 
+***
+
+### 28-05-2024
+- beoordeling section toggelen geactveerd door click event
+- werken aan het maken van een pop over 
+
+***
+
+
+### 30-05-2024
+- Sprint review met Funda
