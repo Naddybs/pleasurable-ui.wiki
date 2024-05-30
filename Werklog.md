@@ -29,6 +29,9 @@
 - Eerste opzet server gebouwd
 - Eerste pull request gemaakt!!
 
+<img width="600" alt="Schermafbeelding 2024-05-22 om 11 27 38" src="https://github.com/Naddybs/pleasurable-ui/assets/144009698/b3046eb9-c11b-4c95-961a-e18e598b0dd3">
+
+
 ***
 ### 18-05-2024
 - Nieuw design gemaakt lijsten pagina
