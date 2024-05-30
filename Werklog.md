@@ -50,7 +50,7 @@
 
 ***
 
-22-05-2024
+### 22-05-2024
 - presentatie pleasurable form validation
 - UI states beoordelings form ontworpen
 <img width="500" alt="Schermafbeelding 2024-05-30 om 21 46 28" src="https://github.com/Naddybs/pleasurable-ui/assets/144009698/e2f361e3-cbc9-4053-a7df-bd9849caa32f">
@@ -66,7 +66,7 @@
 
 ***
 
-24-05-2024
+### 24-05-2024
 - Posten sterrenbeoordeling gelukt!! 
 - Nieuw ontwerp sterrenbeoordeling gemaakt
 - Submit button states ontworpen (pleasurable form validation)
