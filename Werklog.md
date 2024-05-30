@@ -70,5 +70,13 @@
 
 <img width="600" alt="Schermafbeelding 2024-05-25 om 01 39 03" src="https://github.com/Naddybs/pleasurable-ui/assets/144009698/7500b563-d4eb-4090-b439-f4f42593957e">
 
+***
 
+
+### 26-05-2024
+- Sterren vormgeving pleasurable gemaakt.
+- Kleuren overgang toegevoegd om te laten zien aan de hand van kleuren hoe goed of slecht je beoordeling is per punt
+- Waardes van de ingevulde gegevens worden nu aangepast door JavaScript
+<img width="600" alt="Schermafbeelding 2024-05-26 om 20 38 58" src="https://github.com/Naddybs/pleasurable-ui/assets/144009698/a84c0289-639c-4967-9006-cdd648dc33a6">
+<img width="600" alt="Schermafbeelding 2024-05-27 om 10 56 03" src="https://github.com/Naddybs/pleasurable-ui/assets/144009698/8db5b686-7744-4722-a5e0-477616374719">
 
