@@ -30,10 +30,25 @@
 - Eerste pull request gemaakt!!
 
 ***
+### 18-05-2024
+- Nieuw design gemaakt lijsten pagina
+- Beoordeling functionaliteit ontworpen
+<img width="600" alt="Schermafbeelding 2024-05-25 om 00 15 28" src="https://github.com/Naddybs/pleasurable-ui/assets/144009698/e1ec43e3-e287-4356-b1c0-e0ad2a193d0c">
+
+<img width="600" alt="Schermafbeelding 2024-05-25 om 01 39 44" src="https://github.com/Naddybs/pleasurable-ui/assets/144009698/bc069b7a-b043-45f9-a74c-4ace23c0c402">
+
+
 ### 20-05-2024
+
+
 - Kampvuursessie gedaan en de huidige samenwerking besproken
 
 <img width="600" alt="Schermafbeelding 2024-05-31 om 01 02 33" src="https://github.com/Naddybs/pleasurable-ui/assets/144009698/6d9c498e-9c5b-43ce-9174-6159243e6d50">
 
+22-05-2024
+- presentatie pleasurable form validation
+- 
 
 ***
+### 23-05-2024
+tweede laag PE vormgeving huizen section verbeterd 
