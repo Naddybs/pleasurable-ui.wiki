@@ -2,7 +2,7 @@
 
 _Ik leg vooraf vast aan welke punten ik wil dat mijn website/ functionaliteit aan voldoet. Aan de hand hiervan ga ik een ontwerp maken. Mijn doelen zijn:_
 
-Ik begon mijn ontwerp proces door mezelf te verdiepen in de wensen en behoeften van de eindgebruiker. Wie zijn ze? Wat willen ze bereiken met de beoordelingsfunctionaliteit? Door deze vragen te beantwoorden, legde ik de basis voor een gebruiksvriendelijke interface.
+`Ik begin mijn ontwerp proces door mezelf te verdiepen in de wensen en behoeften van de eindgebruiker. Wie zijn ze? Wat willen ze bereiken met de beoordelingsfunctionaliteit? Door deze vragen te beantwoorden, leg ik de basis voor een gebruiksvriendelijke interface.`
 
 - Met de gebruiker in gedachte koos ik voor een simpele layout. Het moet overzichtelijk en makkelijk te navigeren/begrijpen zijn. 
 - Ook wilde ik me zoveel mogelijk houden aan de kenmerkende styleguide elementen van Funda. Dus consistent kleurgebruik, typografie en knoppen voor een herkenbare en geordende interface.
