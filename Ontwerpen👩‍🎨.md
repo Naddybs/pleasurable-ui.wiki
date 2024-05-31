@@ -23,6 +23,8 @@ Ik ben begonnen met het vernieuwen van de lijsten pagina en het design van de ho
 <img width="579" alt="Schermafbeelding 2024-05-25 om 00 15 28" src="https://github.com/Naddybs/pleasurable-ui/assets/144009698/fe282ef3-440b-41ca-988f-52a15a35fc6d">
 
 
+***
+
 
 ### Ontwerpen van de beoordelingssection
 Na het vernieuwen van de lijstenpagina, heb ik een nieuwe beoordelingssection ontworpen, dit keer met sterren. Het doel was om de gebruikers een intuïtieve manier te bieden om hun mening over een huis te geven. Sterrenbeoordelingen zijn een bekende en eenvoudige methode die voor de meeste gebruikers direct begrijpelijk is.
@@ -45,6 +47,8 @@ _Breakdown_
 - `Active State:` Geeft aan dat de beoordeling wordt verstuurd, met een duidelijke visuele verandering aan de submit knop.
 - `Success State:` Laat een bevestiging zien dat de beoordeling succesvol is verzonden, wat de gebruiker geruststelt dat hun input is ontvangen.
 - `Error State:` Geeft aan als er iets mis is gegaan bij het versturen van de beoordeling, zodat de gebruiker weet dat ze het opnieuw moeten proberen.
+
+***
 
 
 ### Feedback en Forward
