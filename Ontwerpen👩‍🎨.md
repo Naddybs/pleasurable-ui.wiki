@@ -17,6 +17,29 @@
 
 ***
 
+### Ontwerpen van de lijstenpagina - house card design ✨
+Ik ben begonnen met het vernieuwen van de lijsten pagina en het design van de house cards. Deze elementen vormen de tweede laag van PE, dus de visuele vormgeving verbeteren. De vernieuwde lijsten pagina is overzichtelijker en aantrekkelijker, met duidelijke en visueel aangename house cards die gebruikers. Hierbij heb ik gelet op consistentie in de layout en gebruik van kleur en typografie om een prettige visuele ervaring te bieden. 
+
+<img width="579" alt="Schermafbeelding 2024-05-25 om 00 15 28" src="https://github.com/Naddybs/pleasurable-ui/assets/144009698/fe282ef3-440b-41ca-988f-52a15a35fc6d">
+
+
+
+Stap 2: Ontwerpen van de Beoordelingssectie
+Na het vernieuwen van de lijstenpagina, heb ik een nieuwe beoordelingssectie ontworpen, dit keer met sterren. Het doel was om de gebruikers een intuïtieve manier te bieden om hun mening over een huis te geven. Sterrenbeoordelingen zijn een bekende en eenvoudige methode die voor de meeste gebruikers direct begrijpelijk is.
+
+Stap 3: Verschillende UI States Ontwerpen
+Om ervoor te zorgen dat gebruikers duidelijke feedback krijgen tijdens het beoordelen, heb ik verschillende UI-states van het formulier en de submit-knop ontworpen. Dit is essentieel voor een pleasurable user interface, omdat het gebruikers direct laat zien wat de status van hun actie is:
+
+Idle State: De normale staat van het beoordelingsformulier, waarin de gebruiker een beoordeling kan invoeren.
+Hover State: Visuele feedback wanneer de gebruiker met de muis over de sterren of submit-knop gaat, waardoor het duidelijk is dat deze elementen interactief zijn.
+Active State: Geeft aan dat de beoordeling wordt verstuurd, met een duidelijke visuele verandering aan de submit-knop.
+Success State: Laat een bevestiging zien dat de beoordeling succesvol is verzonden, wat de gebruiker geruststelt dat hun input is ontvangen.
+Error State: Geeft aan als er iets mis is gegaan bij het versturen van de beoordeling, zodat de gebruiker weet dat ze het opnieuw moeten proberen.
+Feedback en Forward Denken
+Tijdens het ontwerpen heb ik constant gedacht aan de behoeften en verwachtingen van de eindgebruiker. Door duidelijke feedback te geven via de verschillende UI-states, zorg ik ervoor dat gebruikers altijd weten wat er gebeurt. Dit voorkomt verwarring en verhoogt de gebruiksvriendelijkheid.
+
+Daarnaast heb ik forward-thinking toegepast door te anticiperen op toekomstige functies. Hoewel ik me nu vooral op individuele beoordelingen richt, heb ik al nagedacht over hoe deze beoordelingen in een latere fase samengevoegd kunnen worden voor collaboratieve evaluaties. Dit betekent dat de basis die ik nu leg, eenvoudig kan worden uitgebreid zonder dat het ontwerp fundamenteel aangepast hoeft te worden.
+
 
 
 
