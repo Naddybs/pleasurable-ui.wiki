@@ -5,7 +5,7 @@
 
 ## Ontwerpbenadering eerste stappen...
 
-_Ik leg vooraf vast aan welke punten ik wil dat mijn website/ functionaliteit aan voldoet. Aan de hand hiervan ga ik een ontwerp maken. Mijn doelen zijn:_
+> Ik leg vooraf vast aan welke punten ik wil dat mijn website/ functionaliteit aan voldoet. Aan de hand hiervan ga ik een ontwerp maken. Mijn doelen zijn:
 
 `Ik begin mijn ontwerp proces door mezelf te verdiepen in de wensen en behoeften van de eindgebruiker. Wie zijn ze? Wat willen ze bereiken met de beoordelingsfunctionaliteit? Door deze vragen te beantwoorden, leg ik de basis voor een gebruiksvriendelijke interface.`
 
