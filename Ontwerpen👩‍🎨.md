@@ -39,6 +39,7 @@ Om ervoor te zorgen dat gebruikers duidelijke feedback krijgen tijdens het beoor
 <img width="332" alt="Schermafbeelding 2024-05-30 om 21 46 49" src="https://github.com/Naddybs/pleasurable-ui/assets/144009698/0e282ed6-e556-4815-842c-ecdea6f27c62">
 <img width="503" alt="Schermafbeelding 2024-05-25 om 01 39 03" src="https://github.com/Naddybs/pleasurable-ui/assets/144009698/b08df192-4c9c-49b4-9dea-c3be3a582046">
 
+_Breakdown_
 - `Zero State:` De normale staat van het beoordelingsformulier, waarin de gebruiker een beoordeling kan invoeren.
 - `Hover State:` Visuele feedback wanneer de gebruiker met de muis over de sterren of submit gaat, waardoor het duidelijk is dat deze elementen interactief zijn.
 - `Active State:` Geeft aan dat de beoordeling wordt verstuurd, met een duidelijke visuele verandering aan de submit knop.
