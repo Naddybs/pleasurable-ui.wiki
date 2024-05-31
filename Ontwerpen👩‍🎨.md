@@ -1,1 +1,17 @@
-.
+
+
+
+Ik begon mijn ontwerp proces door mezelf te verdiepen in de wensen en behoeften van de eindgebruiker. Wie zijn ze? Wat willen ze bereiken met de beoordelingsfunctionaliteit? Door deze vragen te beantwoorden, legde ik de basis voor een gebruiksvriendelijke interface.
+- Met de gebruiker in gedachte koos ik voor een simpele layout. Het moet overzichtelijk en makkelijk te navigeren/begrijpen zijn. 
+- Ook wilde ik me zoveel mogelijk houden aan de kenmerkende styleguide elementen van Funda. Dus consistent kleurgebruik, typografie en knoppen voor een herkenbare en geordende interface.
+- Ik wilde dat de beoordeling pop up niet alleen functioneel ws maar ook een moderne uitstraling heeft die een uitnodigend is.
+- Visuele feedback is belangrijk. De knop moet een duidelijke bevestiging weergeven van de interactie en de state waarin die zich bevindt.
+- De functionaliteit moet toegankelijk zijn voor iedereen. 
+
+
+
+
+
+
+
+
