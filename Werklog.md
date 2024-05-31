@@ -63,6 +63,7 @@
 - sterren beoordeling toegevoegd gegevens worden nog niet gepost :(
 
 <img width="600" alt="Schermafbeelding 2024-05-23 om 16 16 16" src="https://github.com/Naddybs/pleasurable-ui/assets/144009698/4a7f6fcb-d3f7-40a4-b67b-e31c5a15576b">
+<img width="1224" alt="Schermafbeelding 2024-05-31 om 02 48 14" src="https://github.com/Naddybs/pleasurable-ui/assets/144009698/7eff3996-d3af-4eba-a63d-b57ebf1236f0">
 
 ***
 
