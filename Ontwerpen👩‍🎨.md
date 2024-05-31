@@ -1,4 +1,4 @@
-Ontwerpbenadering 
+## Ontwerpbenadering 
 
 _Ik leg vooraf vast aan welke punten ik wil dat mijn website/ functionaliteit aan voldoet. Aan de hand hiervan ga ik een ontwerp maken. Mijn doelen zijn:_
 
