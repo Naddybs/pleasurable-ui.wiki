@@ -56,8 +56,8 @@ Tijdens het ontwerpen heb ik constant gedacht aan de behoeften en verwachtingen 
 
 Daarnaast heb ik forward thinking toegepast door te anticiperen op toekomstige functies. Hoewel ik me nu vooral op individuele beoordelingen richt, heb ik al nagedacht over hoe deze beoordelingen in een latere fase samengevoegd kunnen worden voor collaboratieve evaluaties.
 
-
-
+_Breakdown schets_
+<img width="500" alt="Schermafbeelding 2024-04-19 om 11 37 35" src="https://github.com/Naddybs/pleasurable-ui/assets/144009698/df4b8b9a-c116-4122-84c2-ca9f56f734a1">
 
 
 
