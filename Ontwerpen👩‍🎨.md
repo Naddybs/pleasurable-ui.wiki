@@ -1,4 +1,4 @@
-## Ontwerpbenadering 
+## Ontwerpbenadering eerste stappen...
 
 _Ik leg vooraf vast aan welke punten ik wil dat mijn website/ functionaliteit aan voldoet. Aan de hand hiervan ga ik een ontwerp maken. Mijn doelen zijn:_
 
@@ -9,6 +9,8 @@ _Ik leg vooraf vast aan welke punten ik wil dat mijn website/ functionaliteit aa
 - Ik wilde dat de beoordeling pop up niet alleen functioneel ws maar ook een moderne uitstraling heeft die een uitnodigend is.
 - Visuele feedback is belangrijk. De knop moet een duidelijke bevestiging weergeven van de interactie en de state waarin die zich bevindt.
 - De functionaliteit moet toegankelijk zijn voor iedereen. 
+
+***
 
 
 
