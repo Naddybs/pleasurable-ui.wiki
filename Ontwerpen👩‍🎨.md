@@ -24,30 +24,32 @@ Ik ben begonnen met het vernieuwen van de lijsten pagina en het design van de ho
 
 
 
-Ontwerpen van de beoordelingssection
+### Ontwerpen van de beoordelingssection
 Na het vernieuwen van de lijstenpagina, heb ik een nieuwe beoordelingssection ontworpen, dit keer met sterren. Het doel was om de gebruikers een intuïtieve manier te bieden om hun mening over een huis te geven. Sterrenbeoordelingen zijn een bekende en eenvoudige methode die voor de meeste gebruikers direct begrijpelijk is.
 
 <img width="430" alt="Schermafbeelding 2024-05-25 om 01 39 44" src="https://github.com/Naddybs/pleasurable-ui/assets/144009698/079baa55-42a1-47fc-9626-ac08f13bf8af">
 
+***
 
-Verschillende UI states ontwerpen
+
+### Verschillende UI states ontwerpen
 Om ervoor te zorgen dat gebruikers duidelijke feedback krijgen tijdens het beoordelen, heb ik verschillende UI states van het formulier en de submit knop ontworpen. Dit is belangrijk voor een pleasurable user interface, omdat het gebruikers direct laat zien wat de status van hun actie is:
 
 <img width="336" alt="Schermafbeelding 2024-05-30 om 21 46 28" src="https://github.com/Naddybs/pleasurable-ui/assets/144009698/3b0a401a-7170-4fda-b065-b989ce411f61">
 <img width="332" alt="Schermafbeelding 2024-05-30 om 21 46 49" src="https://github.com/Naddybs/pleasurable-ui/assets/144009698/0e282ed6-e556-4815-842c-ecdea6f27c62">
 <img width="503" alt="Schermafbeelding 2024-05-25 om 01 39 03" src="https://github.com/Naddybs/pleasurable-ui/assets/144009698/b08df192-4c9c-49b4-9dea-c3be3a582046">
 
-- Zero State: De normale staat van het beoordelingsformulier, waarin de gebruiker een beoordeling kan invoeren.
-- Hover State: Visuele feedback wanneer de gebruiker met de muis over de sterren of submit gaat, waardoor het duidelijk is dat deze elementen interactief zijn.
-- Active State: Geeft aan dat de beoordeling wordt verstuurd, met een duidelijke visuele verandering aan de submit knop.
-- Success State: Laat een bevestiging zien dat de beoordeling succesvol is verzonden, wat de gebruiker geruststelt dat hun input is ontvangen.
-- Error State: Geeft aan als er iets mis is gegaan bij het versturen van de beoordeling, zodat de gebruiker weet dat ze het opnieuw moeten proberen.
+- `Zero State:` De normale staat van het beoordelingsformulier, waarin de gebruiker een beoordeling kan invoeren.
+- `Hover State:` Visuele feedback wanneer de gebruiker met de muis over de sterren of submit gaat, waardoor het duidelijk is dat deze elementen interactief zijn.
+- `Active State:` Geeft aan dat de beoordeling wordt verstuurd, met een duidelijke visuele verandering aan de submit knop.
+- `Success State:` Laat een bevestiging zien dat de beoordeling succesvol is verzonden, wat de gebruiker geruststelt dat hun input is ontvangen.
+- `Error State:` Geeft aan als er iets mis is gegaan bij het versturen van de beoordeling, zodat de gebruiker weet dat ze het opnieuw moeten proberen.
 
 
-Feedback en Forward Denken
-Tijdens het ontwerpen heb ik constant gedacht aan de behoeften en verwachtingen van de eindgebruiker. Door duidelijke feedback te geven via de verschillende UI-states, zorg ik ervoor dat gebruikers altijd weten wat er gebeurt. Dit voorkomt verwarring en verhoogt de gebruiksvriendelijkheid.
+### Feedback en Forward
+Tijdens het ontwerpen heb ik constant gedacht aan de behoeften en verwachtingen van de eindgebruiker. Door duidelijke feedback te geven via de verschillende UI states, zorg ik ervoor dat gebruikers altijd weten wat er gebeurt. Dit voorkomt verwarring en verhoogt de gebruiksvriendelijkheid.
 
-Daarnaast heb ik forward-thinking toegepast door te anticiperen op toekomstige functies. Hoewel ik me nu vooral op individuele beoordelingen richt, heb ik al nagedacht over hoe deze beoordelingen in een latere fase samengevoegd kunnen worden voor collaboratieve evaluaties. Dit betekent dat de basis die ik nu leg, eenvoudig kan worden uitgebreid zonder dat het ontwerp fundamenteel aangepast hoeft te worden.
+Daarnaast heb ik forward thinking toegepast door te anticiperen op toekomstige functies. Hoewel ik me nu vooral op individuele beoordelingen richt, heb ik al nagedacht over hoe deze beoordelingen in een latere fase samengevoegd kunnen worden voor collaboratieve evaluaties.
 
 
 
