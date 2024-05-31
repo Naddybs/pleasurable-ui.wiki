@@ -1,4 +1,4 @@
-Ontwerpfase: Interactieve functionaliteit visualiseren ✨
+# Ontwerpfase: Interactieve functionaliteit visualiseren ✨
 > In deze ontwerpfase heb ik me volledig gericht op het creëren van een interactieve en gebruiksvriendelijke webpagina voor Funda, waar gebruikers beoordelingen kunnen achterlaten voor huizen in hun lijst. Het hoofddoel is om een pleasurable gebruikerservaring te bieden, waarbij gebruiksgemak en visuele aantrekkelijkheid hand in hand gaan.
 
 ***
